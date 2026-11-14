@@ -1,9 +1,9 @@
 {
   "android": {
     "version": "1.0.1",
-    "build": 21,
+    "build": 23,
     "url": "https://play.google.com/store/apps/details?id=com.argeontur.admin",
-    "notes": "Canlı yayında kalabalık gruplar için bağlantı iyileştirmeleri, dinleyici sayacı ve sadeleşen üst bar."
+    "notes": "Yayın kesilince bağlantı kendiliğinden onarılır; yayın yolculara ulaşmazsa uyarı verir; sorun kaydı iyileştirildi."
   },
   "ios": {
     "version": "1.0.1",
