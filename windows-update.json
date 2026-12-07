@@ -10,5 +10,13 @@
     "build": 3,
     "url": "https://testflight.apple.com/join/DTD1DqER",
     "notes": "Canlı yayında kalabalık gruplar için bağlantı iyileştirmeleri, dinleyici sayacı ve sadeleşen üst bar."
+  },
+  "windows": {
+    "version": "1.0.1",
+    "build": 28,
+    "url": "https://github.com/wetadeveloper/u-z60u8evsix/releases/download/windows-v1.0.1%2B28-test/ArgeonTurizm-Yonetim-Setup.exe",
+    "sha256": "2848b6df3419bd65e8d6be442eb40bdc88e12dbf8fac3b460a70b47a56f05529",
+    "size": 26124235,
+    "notes": "Yeni tasarım: Genel Bakış, Bildirim Gönder, Kayboldum Çağrıları ve Canlı Rehber Yayını; yayında internet ve mikrofon uyarıları."
   }
 }
